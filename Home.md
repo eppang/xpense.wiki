@@ -1,6 +1,17 @@
 # Home
 Aloha, and welcome to the xpense wiki page! Xpense is a expense tracker web app made by Team E<sup>2</sup>. Xpense allows you to easily record your expenses and sort them into different accounts. Users will be able to enter a preexisting sum of money they already have and log the withdrawals and deposits conducted. Our web app does not use any of your actual bank or card information, so users do not have to worry about entering any sensitive personal information.
 
+# Table of Contents
+* [Contact Us](#contact-us)
+* [User Guide](#user-guide)
+    * [Registration](#registration)
+    * [Creating your first account](#creating-your-first-account)
+    * [Overview](#overview)
+    * [Account overview](#account-overview)
+        * [Depositing/withdrawing money](#depositingwithdrawing-money)
+    * [Security Notes & Disclaimers](#security-notes--disclaimers)
+    * [Copyright](#copyright)
+
 # Contact Us
 Team E<sup>2</sup> consists of members Emily Pang and Ethan Chow. 
 Contact information can be given upon request.
