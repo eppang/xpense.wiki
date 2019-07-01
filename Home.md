@@ -18,9 +18,9 @@ Contact information can be given upon request.
 
 # User Guide
 ## Registration
-The first thing to do when using our app is to make an account! Even though xpense does not use any of your bank information, it's still good to protect your spending information, as well as the information of any amount of money you claim to own. We do this by making every user sign in with an email and a password. To get started, click on the 'SIGN UP' button on the home screen to get taken to our registration page.
+The first thing to do when using our app is to make an account! Even though xpense does not use any of your bank information, it's still good to protect your spending information, as well as the information of any amount of money you claim to own. We do this by making every user sign in with an email and a password. To get started, click on the 'SIGN UP' button on the home screen in the top right corner to get taken to our registration page.
 
-<picture>
+![The registration page](https://github.com/eppang/xpense/blob/master/doc/image/registration.PNG?raw=true "The registration page")
 
 On the registration home page, enter in your email and create a password. Each password must have:
 
@@ -35,11 +35,11 @@ After doing this, click on the 'REGISTER' button.
 
 A page will pop up saying that you were sent a verification email to the email address you have provided. At this point, check your email and click on the verification link provided.
 
-![The verification page](https://github.com/eppang/xpense/blob/master/doc/image/verification.png?raw=true "The verification page")
+![The verification page](https://github.com/eppang/xpense/blob/master/doc/image/verification.PNG?raw=true "The verification page")
 
 When you click on the link in your email, it will take you to a 401 error page, like the one pictured below. Don't worry - this is normal!
 
-![The error page](https://github.com/eppang/xpense/blob/master/doc/image/error.png?raw=true "The error page")
+![The error page](https://github.com/eppang/xpense/blob/master/doc/image/error.PNG?raw=true "The error page")
 
 This means that your account is verified, and you can click on the 'Try logging in' link at the bottom of the page. This will take you back to the home page, where you can log into your account.
 
@@ -47,7 +47,7 @@ This means that your account is verified, and you can click on the 'Try logging 
 
 Once you log in, you will be redirected to Okta, a trusted company that we use to manage user authentication. 
 
-![The okta page](https://github.com/eppang/xpense/blob/master/doc/image/okta.png?raw=true "The okta page")
+![The okta page](https://github.com/eppang/xpense/blob/master/doc/image/okta.PNG?raw=true "The okta page")
 
 From here, you will choose a security question and provide the correct answer to the question. After that, choose a photo you like from the provided photos. This process ensures your account's security in case anyone tries to reset your password. Be sure to take note of the information you provided and store it somewhere you trust, in case you ever need to use it. After you are finished, click on 'Create My Account'.
 
@@ -67,7 +67,7 @@ Now, we're finally ready to start keeping track of our spending. Enter in the na
 
 ## Account Overview
 
-![The account overview page](https://github.com/eppang/xpense/blob/master/doc/image/account-overview.png?raw=true "The account overview page")
+![The account overview page](https://github.com/eppang/xpense/blob/master/doc/image/account-overview.PNG?raw=true "The account overview page")
 
 You can view individual account information by clicking on the name of the account in the user home page. In the account overview, you can view all the transactions made to the account you're focusing on. Each transaction displays a title pertaining to what the transaction was for, the date it was created, and how much money was deposited or withdrawn from the account.
 
@@ -75,7 +75,7 @@ You can view individual account information by clicking on the name of the accou
 
 In the upper right corner, there is a plus dropdown button that will allow you to add a deposit or withdrawal transaction. Upon clicking one of the options, a pop-up window will appear.
 
-![The account transaction page](https://github.com/eppang/xpense/blob/master/doc/image/transaction.png?raw=true "The account transaction page")
+![The account transaction page](https://github.com/eppang/xpense/blob/master/doc/image/transaction.PNG?raw=true "The account transaction page")
 
 In this window, you can input what the transaction is for, the date, as well as how much money you want to withdraw or deposit. Once you are finished, you can hit the 'FINISH' button. After you confirm the transaction, it will appear at the top of the list of transactions in the account overview, and the overall account total at the top of the overview will change to reflect the amount of money you have deposited or withdrawn.
 
