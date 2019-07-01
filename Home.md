@@ -43,17 +43,17 @@ A page will pop up saying that you were sent a verification email to the email a
 
 Once your account is verified, you can go back to our home page and log in to continue to the next step!
 
-*picture of login page*
+[[https://github.com/eppang/xpense/blob/master/doc/image/signin.png?raw=true|alt=The sign-in page]]
 
 ## Creating your first account
 
-*picture of savings account creation page*
+[[https://github.com/eppang/xpense/blob/master/doc/image/account-setup.png?raw=true|alt=The account creation page]]
 
 Now, we're finally ready to start keeping track of our spending. After logging in, you will be taken to the account creation page. Enter in the name of the account you will be keeping track of (e.g. savings, checking, wallet...). Then, enter the amount of money that is currently associated with that account. Once all this information is entered, you can go ahead and hit the 'FINISH' button! Of course, if you would like to create another account, you can click the 'ADD ANOTHER ACCOUNT' button and repeat this process.
 
 ## Overview
 
-*picture of overview page*
+[[https://github.com/eppang/xpense/blob/master/doc/image/overview.png?raw=true|alt=The overview page]]
 
 The overview page is essentially the home page of the app. It displays all of your accounts along with their current balances. You can click on any of the account names to view a more detailed overview of the account, as well as to log any transactions within that account.
 
