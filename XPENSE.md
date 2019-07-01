@@ -2,16 +2,63 @@
 Aloha, and welcome to the xpense wiki page! Xpense is a expense tracker web app made by Team E<sup>2</sup>. Xpense allows you to easily record your expenses and sort them into different accounts. Users will be able to enter a preexisting sum of money they already have and log the withdrawals and deposits conducted. Our web app does not use any of your actual bank or card information, so users do not have to worry about entering any sensitive personal information.
 
 # Contact Us
-Team E<sup>2</sup> consists of members Emily Pang and Ethan Chow. Contact information can be given upon request.
+Team E<sup>2</sup> consists of members Emily Pang and Ethan Chow. 
+Contact information can be given upon request.
 
 # User Guide
-## Installation
-
 ## Registration
+The first thing to do when using our app is to make an account! Even though xpense does not use any of your bank information, it's still good to protect your spending information, as well as the information of any amount of money you claim to own. We do this by making every user sign in with an email and a password. To get started, click on the 'SIGN UP' button on the home screen to get taken to our registration page.
+
+<picture>
+
+On the registration home page, enter in your email and create a password. Each password must have:
+
+- At least 8 characters
+- At least 1 number
+- At least 1 lowercase letter
+- At least 1 uppercase letter
+- A symbol (e.g. !@#$%^&*)
+- Cannot be the same as your email
+
+After doing this, click on the 'REGISTER' button. A page will pop up saying that you were sent a verification email to the email address you have provided. At this point, check your email and click on the verification link provided.
+
+*picture of verification email page*
+
+Once your account is verified, you can go back to our home page and log in to continue to the next step!
+
+*picture of login page*
 
 ## Creating your first account
 
-## Depositing/withdrawing money
+*picture of savings account creation page*
+
+Now, we're finally ready to start keeping track of our spending. After logging in, you will be taken to the account creation page. Enter in the name of the account you will be keeping track of (e.g. savings, checking, wallet...). Then, enter the amount of money that is currently associated with that account. Once all this information is entered, you can go ahead and hit the 'FINISH' button! Of course, if you would like to create another account, you can click the 'ADD ANOTHER ACCOUNT' button and repeat this process.
+
+## Overview
+
+*picture of overview page*
+
+The overview page is essentially the home page of the app. It displays all of your accounts along with their current balances. You can click on any of the account names to view a more detailed overview of the account, as well as to log any transactions within that account.
+
+Additionally, you can click on the button with the plus sign on the right-hand side to add another account.
+
+## Account Overview
+
+*picture of account overview page*
+
+In the account overview, you can view all the transactions made to the account you're focusing on. Each transaction displays a title pertaining to what the transaction was for, the date it was created, and how much money was deposited or withdrawn from the account.
+
+### Depositing/withdrawing money
+
+*picture of button with dropdown displaying deposit & withdrawal options*
+
+In the upper right corner, there is a dropdown button that will allow you to add a deposit or withdrawal transaction. Upon clicking one of the options, a pop-up window will appear.
+
+*picture of deposit pop-up*
+
+In this window, you can input what the transaction is for as well as how much money you want to withdraw or deposit. Once you are finished, you can hit the 'FINISH' button. After you confirm the transaction, it will appear at the top of the list of transactions in the account overview, and the overall account total at the top of the overview will change to reflect the amount of money you have deposited or withdrawn.
+
+## Security Notes & Disclaimers
 
 ## Copyright
 Copyright 2019 Team E<sup>2</sup>
