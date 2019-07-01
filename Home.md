@@ -33,47 +33,51 @@ On the registration home page, enter in your email and create a password. Each p
 
 After doing this, click on the 'REGISTER' button. 
 
-*picture of okta page*
-
-You will be redirected to Okta, a trusted company that we use to manage user authentication. From here, you will choose a security question and provide the correct answer to the question. After that, choose a photo you like from the provided photos. This process ensures your account's security in case anyone tries to reset your password. Be sure to take note of the information you provided and store it somewhere you trust, in case you ever need to use it. After you are finished, click on 'Create My Account'.
-
 A page will pop up saying that you were sent a verification email to the email address you have provided. At this point, check your email and click on the verification link provided.
 
-*picture of verification email page*
+![The verification page](https://github.com/eppang/xpense/blob/master/doc/image/verification.png?raw=true "The verification page")
 
-Once your account is verified, you can go back to our home page and log in to continue to the next step!
+When you click on the link in your email, it will take you to a 401 error page, like the one pictured below. Don't worry - this is normal!
+
+![The error page](https://github.com/eppang/xpense/blob/master/doc/image/error.png?raw=true "The error page")
+
+This means that your account is verified, and you can click on the 'Try logging in' link at the bottom of the page. This will take you back to the home page, where you can log into your account.
 
 ![The sign-in page](https://github.com/eppang/xpense/blob/master/doc/image/signin.png?raw=true "The sign-in page")
 
-## Creating your first account
+Once you log in, you will be redirected to Okta, a trusted company that we use to manage user authentication. 
 
-![The account creation page](https://github.com/eppang/xpense/blob/master/doc/image/account-setup.png?raw=true "The account creation page")
+![The okta page](https://github.com/eppang/xpense/blob/master/doc/image/okta.png?raw=true "The okta page")
 
-Now, we're finally ready to start keeping track of our spending. After logging in, you will be taken to the account creation page. Enter in the name of the account you will be keeping track of (e.g. savings, checking, wallet...). Then, enter the amount of money that is currently associated with that account. Once all this information is entered, you can go ahead and hit the 'FINISH' button! Of course, if you would like to create another account, you can click the 'ADD ANOTHER ACCOUNT' button and repeat this process.
+From here, you will choose a security question and provide the correct answer to the question. After that, choose a photo you like from the provided photos. This process ensures your account's security in case anyone tries to reset your password. Be sure to take note of the information you provided and store it somewhere you trust, in case you ever need to use it. After you are finished, click on 'Create My Account'.
 
 ## Overview
 
 ![The overview page](https://github.com/eppang/xpense/blob/master/doc/image/overview.png?raw=true "The overview page")
 
-The overview page is essentially the home page of the app. It displays all of your accounts along with their current balances. You can click on any of the account names to view a more detailed overview of the account, as well as to log any transactions within that account.
+The overview page is essentially the user home page of the app. It displays all of your accounts along with their current balances. You can click on any of the account names to view a more detailed overview of the account, as well as to log any transactions within that account. At any time, you can return to this page by clicking the xpense logo in the top left corner.
 
 Additionally, you can click on the button with the plus sign on the right-hand side to add another account.
 
+## Creating your first account
+
+![The account creation page](https://github.com/eppang/xpense/blob/master/doc/image/account-setup.png?raw=true "The account creation page")
+
+Now, we're finally ready to start keeping track of our spending. Enter in the name of the account you will be keeping track of (e.g. savings, checking, wallet...). Then, enter the amount of money that is currently associated with that account. Once all this information is entered, you can go ahead and hit the 'FINISH' button! Of course, if you would like to create another account, you can click the 'ADD ANOTHER ACCOUNT' button and repeat this process.
+
 ## Account Overview
 
-*picture of account overview page*
+![The account overview page](https://github.com/eppang/xpense/blob/master/doc/image/account-overview.png?raw=true "The account overview page")
 
-In the account overview, you can view all the transactions made to the account you're focusing on. Each transaction displays a title pertaining to what the transaction was for, the date it was created, and how much money was deposited or withdrawn from the account.
+You can view individual account information by clicking on the name of the account in the user home page. In the account overview, you can view all the transactions made to the account you're focusing on. Each transaction displays a title pertaining to what the transaction was for, the date it was created, and how much money was deposited or withdrawn from the account.
 
 ### Depositing/withdrawing money
 
-*picture of button with dropdown displaying deposit & withdrawal options*
+In the upper right corner, there is a plus dropdown button that will allow you to add a deposit or withdrawal transaction. Upon clicking one of the options, a pop-up window will appear.
 
-In the upper right corner, there is a dropdown button that will allow you to add a deposit or withdrawal transaction. Upon clicking one of the options, a pop-up window will appear.
+![The account transaction page](https://github.com/eppang/xpense/blob/master/doc/image/transaction.png?raw=true "The account transaction page")
 
-*picture of deposit pop-up*
-
-In this window, you can input what the transaction is for as well as how much money you want to withdraw or deposit. Once you are finished, you can hit the 'FINISH' button. After you confirm the transaction, it will appear at the top of the list of transactions in the account overview, and the overall account total at the top of the overview will change to reflect the amount of money you have deposited or withdrawn.
+In this window, you can input what the transaction is for, the date, as well as how much money you want to withdraw or deposit. Once you are finished, you can hit the 'FINISH' button. After you confirm the transaction, it will appear at the top of the list of transactions in the account overview, and the overall account total at the top of the overview will change to reflect the amount of money you have deposited or withdrawn.
 
 ## Security Notes & Disclaimers
 
