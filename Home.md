@@ -31,7 +31,13 @@ On the registration home page, enter in your email and create a password. Each p
 - A symbol (e.g. !@#$%^&*)
 - Cannot be the same as your email
 
-After doing this, click on the 'REGISTER' button. A page will pop up saying that you were sent a verification email to the email address you have provided. At this point, check your email and click on the verification link provided.
+After doing this, click on the 'REGISTER' button. 
+
+*picture of okta page*
+
+You will be redirected to Okta, a trusted company that we use to manage user authentication. From here, you will choose a security question and provide the correct answer to the question. After that, choose a photo you like from the provided photos. This process ensures your account's security in case anyone tries to reset your password. Be sure to take note of the information you provided and store it somewhere you trust, in case you ever need to use it. After you are finished, click on 'Create My Account'.
+
+A page will pop up saying that you were sent a verification email to the email address you have provided. At this point, check your email and click on the verification link provided.
 
 *picture of verification email page*
 
